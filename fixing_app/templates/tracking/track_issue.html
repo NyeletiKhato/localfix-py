@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Track Issue</title>
+</head>
+<body>
+    <h1>Track an Issue</h1>
+    <form method="post">
+        {% csrf_token %}
+        <label for="issue_id">Issue ID:</label>
+        <input type="text" id="issue_id" name="issue_id" required><br><br>
+        
+        <button type="submit">Track Issue</button>
+    </form>
+</body>
+</html>
